@@ -1,0 +1,22 @@
+{
+  "name": "norton-neo-leaderboard",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --parallel --filter './packages/*' dev",
+    "build": "pnpm --filter '@workspace/api-zod' build && pnpm --filter '@workspace/api' build && pnpm --filter '@workspace/web' build",
+    "typecheck": "pnpm --recursive typecheck",
+    "db:generate": "pnpm --filter '@workspace/api' db:generate",
+    "db:migrate": "pnpm --filter '@workspace/api' db:migrate",
+    "db:push": "pnpm --filter '@workspace/api' db:push"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0-dev.20250522"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

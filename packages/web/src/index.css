@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-family-sans: "Red Hat Display", ui-sans-serif, system-ui, sans-serif;
+
+  --color-neo-wash: #E2E7FF;
+  --color-neo-mid: #BCC8FF;
+  --color-neo-accent: #7890FF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Red Hat Display", ui-sans-serif, system-ui, sans-serif;
+  background: #ffffff;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
